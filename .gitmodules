@@ -48,3 +48,6 @@
 	url = https://github.com/status-im/nim-confutils.git
 	ignore = untracked
 	branch = master
+[submodule "vendor/nim-libbacktrace"]
+	path = vendor/nim-libbacktrace
+	url = https://github.com/status-im/nim-libbacktrace.git
