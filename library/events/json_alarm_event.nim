@@ -13,7 +13,7 @@
 #
 # See additional TODO comments throughout the file for specific guidance.
 
-import std/json, chronos
+import std/json
 import ./json_base_event
 
 # TODO: change the type name to `Json<YourEventName>Event`

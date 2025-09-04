@@ -19,10 +19,9 @@
 #
 # See additional TODO comments throughout the file for specific guidance.
 
-import std/[options, json, strutils, net]
-import chronos, chronicles, results, confutils, confutils/std/net
+import std/json
+import chronos, chronicles, results, confutils
 
-import ../../../alloc
 # TODO: Replace import with ones related to your library's logic
 import ../../../../src/clock
 

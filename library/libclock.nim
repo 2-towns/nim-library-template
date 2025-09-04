@@ -24,7 +24,7 @@
 when defined(linux):
   {.passl: "-Wl,-soname,libclock.so".}
 
-import std/[locks, typetraits, tables, atomics], chronos, chronicles
+import std/[typetraits, tables, atomics], chronos, chronicles
 import
   ./clock_thread/clock_thread,
   ./alloc,

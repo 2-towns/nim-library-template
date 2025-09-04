@@ -19,7 +19,7 @@
 #
 # See additional TODO comments throughout the file for specific guidance.
 
-import std/[options, json, strutils, net, sequtils]
+import std/[json, net, sequtils]
 import chronos, chronicles, results, confutils, confutils/std/net
 
 import ../../../alloc
