@@ -1,6 +1,8 @@
 # Adapt it to the name of your library
 MY_LIB_NAME := clock
 
+LINK_PCRE = 0
+
 .PHONY: lib$(MY_LIB_NAME)
 
 export BUILD_SYSTEM_DIR := vendor/nimbus-build-system
