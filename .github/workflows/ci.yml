@@ -2,9 +2,9 @@ name: CI
 
 on:
   push:
-    branches: [ "main", "master", "chore/fix-template-issues" ]
+    branches: [ "main", "master", "ci" ]
   pull_request:
-    branches: [ "main", "master", "chore/fix-template-issues" ]
+    branches: [ "main", "master", "ci" ]
 
 jobs:
   build:
