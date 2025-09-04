@@ -51,3 +51,5 @@
 [submodule "vendor/nim-libbacktrace"]
 	path = vendor/nim-libbacktrace
 	url = https://github.com/status-im/nim-libbacktrace.git
+	ignore = untracked
+	branch = master
